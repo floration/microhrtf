@@ -37,7 +37,6 @@ force nanohrtf's AVX2 path on the same machine to stand in for CPUs without AVX-
 | Static source, 1024-frame calls | 62 ns/frame | 2.5 / 4.5 ns/frame |
 | Moving source, 64-frame calls | 125 ns/frame | 14 / 21 ns/frame |
 | Moving sources per CPU core at 48 kHz | ~240–290 | ~3,000 (AVX2) / ~4,800 (AVX-512) |
-| Spectral difference vs gghrtf | — | 0.11 dB typical, 0.39 dB worst |
 | Timing (ITD) between nearby directions | jumps up to ~200 µs | smooth |
 | Added latency | none | none |
 | Source code | ~250 lines, 1 file | ~940 lines, 3 files |
